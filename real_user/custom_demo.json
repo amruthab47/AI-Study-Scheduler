@@ -1,0 +1,17 @@
+{
+  "name": "custom_demo",
+  "peak_hour": 14,
+  "procrastination": 0.4,
+  "classes": {
+    "Mon": [9, 10, 11],
+    "Tue": [14, 15],
+    "Wed": [9, 10],
+    "Thu": [11, 12, 13],
+    "Fri": [10, 11]
+  },
+  "subjects": [
+    {"name": "Deep Learning", "difficulty": 0.9, "hours": 6, "deadline_day": 4, "weeks_to_deadline": 0},
+    {"name": "Computer Networks", "difficulty": 0.6, "hours": 4},
+    {"name": "Cloud Computing", "difficulty": 0.5, "hours": 4, "deadline_day": 6, "weeks_to_deadline": 1}
+  ]
+}
